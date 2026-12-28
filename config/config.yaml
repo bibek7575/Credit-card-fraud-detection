@@ -1,0 +1,15 @@
+data:
+  path: data/raw/creditcard.csv
+  target: Class
+  random_state: 42
+  test_size: 0.15
+  validation_size: 0.15
+training:
+  threshold_metric: f1
+  cv_folds: 5
+  models: [logistic_regression, random_forest, xgboost]
+  resampling: [class_weight, smote]
+evaluation:
+  threshold_grid_start: 0.01
+  threshold_grid_stop: 0.99
+  threshold_grid_steps: 99
